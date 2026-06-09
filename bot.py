@@ -70,7 +70,7 @@ async def start(update: Update, context):
         [InlineKeyboardButton("📋 Loyiha ishi", callback_data="section_loyiha")],
         [InlineKeyboardButton("📌 Boshqa ishlar", callback_data="section_boshqa")],
         [InlineKeyboardButton("📥 Mening xaridlarim", callback_data="my_purchases")],
-        [InlineKeyboardButton("👨‍💻 Admin bilan bog'lanish", url="https://t.me/moi783")]
+        [InlineKeyboardButton("👨‍💻 Admin bilan bog'lanish", url="https://t.me/mikrodars2027")]
     ]
     text = "Assalomu alaykum! 👋\n\nMalaka oshirish botiga xush kelibsiz. Qaysi bo'limdan material kerak?"
 
